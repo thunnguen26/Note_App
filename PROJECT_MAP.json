@@ -1,0 +1,21 @@
+{
+  "project": "NoteApp",
+  "package": "com.example.noteapp",
+  "architecture": "Clean MVVM",
+  "firebase": {
+    "auth": "active",
+    "firestore": "active (Stores both notes and Base64 images)",
+    "storage": "disabled (Due to Blaze plan requirement)"
+  },
+  "modules": {
+    "auth": "login/logout + role based UI",
+    "note_list": "realtime display + search",
+    "note_manage": "admin CRUD + Base64 image processing",
+    "navigation": "NavGraph + Route protection"
+  },
+  "constraints": {
+    "note_fields": ["id", "title", "description", "file"],
+    "image_format": "Base64 String in 'file' field",
+    "firestore_limit": "1MB per document"
+  }
+}

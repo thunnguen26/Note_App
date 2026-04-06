@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "737536268841",
+    "project_id": "appmobile-5c12f",
+    "storage_bucket": "appmobile-5c12f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737536268841:android:c11e20619429a9a18b9a38",
+        "android_client_info": {
+          "package_name": "com.example.noteapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "737536268841-sdk8qh03r574td1m1q862h5i4qhnuheb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5a65qWRcLK3crEfBpsD2hhoKnpTGUibI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "737536268841-sdk8qh03r574td1m1q862h5i4qhnuheb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
